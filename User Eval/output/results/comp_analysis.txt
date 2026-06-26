@@ -1,0 +1,51 @@
+==================================================
+DESCRIPTIVOS — BLOQUE COMP
+==================================================
+N = 37
+  COMP1: media=4.22  mediana=4.00  SD=0.82
+  COMP2: media=4.24  mediana=5.00  SD=1.14
+  COMP3: media=4.19  mediana=5.00  SD=1.08
+  COMP4: media=4.38  mediana=5.00  SD=0.86
+
+==================================================
+FIABILIDAD — COMP1 + COMP3 + COMP4
+==================================================
+  Cronbach's alpha = 0.820  (IC95%: 0.689 - 0.901)
+  → Fiabilidad ACEPTABLE (α ≥ .70). Se agregan los 3 ítems en un índice.
+
+==================================================
+ÍNDICE DE PREFERENCIA (media COMP1+COMP3+COMP4)
+==================================================
+  Media   : 4.26
+  Mediana : 4.67
+  SD      : 0.79
+
+==================================================
+WILCOXON — ¿Prefieren la versión personalizada? (índice vs. neutro=3)
+==================================================
+  W    = 613.000
+  p    = 0.0000 ***
+  RBC  = 0.946
+  CLES = nan
+
+  Tabla completa:
+          W_val alternative         p_val       RBC  CLES
+Wilcoxon  613.0     greater  4.685855e-07  0.946032   NaN
+
+==================================================
+WILCOXON — ¿Notaron la diferencia? (COMP2 vs. neutro=3)
+==================================================
+  W    = 494.000
+  p    = 0.0000 ***
+  RBC  = 0.871
+  CLES = nan
+
+  Tabla completa:
+          W_val alternative     p_val       RBC  CLES
+Wilcoxon  494.0     greater  0.000003  0.871212   NaN
+
+==================================================
+RESUMEN PARA EL TFM
+==================================================
+A Wilcoxon signed-rank test compared the aggregated preference index (COMP1, COMP3, COMP4; Cronbach's α = 0.82) against the scale's neutral midpoint. Participants rated the personalized version significantly more favorably (Mdn = 4.7) than the neutral reference point, W = 613.0, p < .001, r = 0.95.
+Similarly, participants clearly noticed the difference between versions (COMP2, Mdn = 5.0), significantly above the neutral midpoint, W = 494.0, p < .001, r = 0.87.

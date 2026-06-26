@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "semantic",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.383,
+    "level_match_pct": 66.7,
+    "total_questions": 12,
+    "level_matches": 8
+  },
+  "questions": [
+    {
+      "question": "¿Dónde nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre del museo que se dedica al arte de Van Gogh en Ámsterdam?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar el nombre de un museo dedicado al arte de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde se encuentra la ciudad de Auvers-sur-Oise, donde Van Gogh vivió sus últimos meses?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar un hecho geográfico básico sobre la ubicación de Auvers-sur-Oise.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué fue lo que le inspiró a Van Gogh para crear sus paisajes y retratos?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta es media porque requiere comprender la inspiración detrás de las obras de arte de Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué enfermedad sufrió Van Gogh durante gran parte de su vida?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta es media porque requiere comprender la enfermedad que sufrió Van Gogh durante gran parte de su vida.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿En qué año falleció Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál fue el nombre de la primera esposa de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar el nombre de la primera esposa de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué estilo artístico se identificó con Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta es difícil porque requiere analizar el estilo artístico asociado con Van Gogh.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué era su profesión antes de convertirse en artista?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta es fácil porque requiere solo recordar la profesión de Van Gogh antes de convertirse en artista.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde está enterrado Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta es media porque requiere comprender la ubicación del entierro de Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué fue el nombre de la casa que vivió en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere recordar un hecho biográfico básico sobre el artista, que cualquier visitante con conocimientos generales podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuándo murió?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere recordar un hecho biográfico básico sobre el artista, que cualquier visitante con conocimientos generales podría saber.",
+      "final_difficulty": 0.2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+==================================================
+DESCRIPTIVOS
+==================================================
+N = 38
+
+Sin personalización (sinPP):
+  Media   : 3.89
+  Mediana : 4.00
+  SD      : 0.91
+
+Con personalización (conPP):
+  Media   : 4.83
+  Mediana : 5.00
+  SD      : 0.35
+
+==================================================
+WILCOXON SIGNED-RANK TEST
+==================================================
+  W    = 13.000
+  p    = 0.0000 ***
+  RBC  = 0.931  (rank-biserial correlation — tamaño del efecto)
+  CLES = 0.820 (probabilidad de que conPP > sinPP para un participante al azar)
+
+  Tabla completa (pingouin):
+          W_val alternative    p_val       RBC      CLES
+Wilcoxon   13.0        less  0.00001  0.931217  0.819945
+
+==================================================
+RESUMEN PARA EL TFM
+==================================================
+A Wilcoxon signed-rank test indicated that participants rated the relevance of trivia questions significantly higher in the adaptive condition (Mdn = 5.0) than in the non-adaptive condition (Mdn = 4.0), W = 13.0, p < .001, r = 0.93.

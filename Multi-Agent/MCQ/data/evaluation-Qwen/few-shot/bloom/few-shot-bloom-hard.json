@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "bloom",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.644,
+    "level_match_pct": 87.5,
+    "total_questions": 16,
+    "level_matches": 14
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el año en que Van Gogh se mudó a Arles y comenzó a trabajar en su serie de obras 'Alfareros'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la vida y obra de Van Gogh, incluyendo su período en Arles y sus series de obras.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál es el nombre del hospital psiquiátrico donde Van Gogh se sometió a un tratamiento en 1889?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la vida y obra de Van Gogh, incluyendo su tratamiento en el Hospital de Saint-Rémy.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué tipo de salud mental tuvo Van Gogh según sus cartas a Theo?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la salud mental de Van Gogh según sus cartas a Theo.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el nombre del psiquiatra que trató a Van Gogh en 1889?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el psiquiatra que trató a Van Gogh en 1889.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó su infancia?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el lugar donde Van Gogh pasó su infancia.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el título de su carta escrita a Theo mientras estaba internado en Saint-Rémy?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la carta escrita a Theo mientras estaba internado en Saint-Rémy.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuántas obras de arte se han atribuido a Van Gogh que ahora se consideran posibles falsificaciones?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el número de obras de arte atribuidas a Van Gogh que ahora se consideran posibles falsificaciones.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó la mayor parte de su vida y donde se inspiró para sus obras?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el lugar donde Van Gogh pasó la mayor parte de su vida y se inspiró para sus obras.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el período artístico que Van Gogh representó en sus obras?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el período artístico que Van Gogh representó en sus obras.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "En qué año se mudó a Arles y comenzó a pintar en un estilo más expresivo.",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el año en que Van Gogh se mudó a Arles y comenzó a pintar en un estilo más expresivo.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué crítico de arte dijo que la obra 'La noche estrellada' era una de las mejores obras de Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere análisis de la obra y conocimiento específico sobre el crítico de arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál de las siguientes obras es una pintura famosa de Van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere evaluación del estilo artístico y conocimiento específico sobre la obra.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuántos hermanos tuvo Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil ya que se trata de un hecho conocido y no requiere análisis.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué estilo de arte influyó en la obra 'La noche estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere análisis del estilo artístico y conocimiento específico sobre la obra.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál de las siguientes fechas es la correcta para el nacimiento de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es fácil ya que se trata de un hecho conocido y no requiere análisis.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Quién fue su amigo y mecenas en Arlés?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere evaluación del estilo artístico y conocimiento específico sobre la obra.",
+      "final_difficulty": 0.8
+    }
+  ]
+}

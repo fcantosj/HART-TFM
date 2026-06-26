@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "semantic",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.561,
+    "level_match_pct": 64.3,
+    "total_questions": 14,
+    "level_matches": 9
+  },
+  "questions": [
+    {
+      "question": "¿Dónde nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho específico sobre la vida de Van Gogh, pero no requiere comprender o analizar su arte.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué ciudad fue donde Van Gogh pintó 'La noche estrellada'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta también requiere recordar un hecho específico sobre la vida de Van Gogh, pero es ligeramente más difícil que la anterior.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuántos años vivió Van Gogh en Arlés?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere comprender el estilo artístico de Van Gogh y su relación con otros movimientos artísticos.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué estilo artístico se asocia con Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere analizar la obra de Van Gogh y su tema, así como comprender el contexto histórico en que se creó.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué fue la causa probable de la muerte de Van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere evaluar la importancia de la obra 'La noche estrellada' en el contexto del arte moderno.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Dónde se encuentra la casa amarilla de Van Gogh en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta es fácil porque requiere recordar un hecho específico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el tema principal de la obra 'La misère ne finira jamais'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta es ligeramente más difícil que la anterior porque requiere recordar un hecho específico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué tema trató en su cuadro 'La noche estrellada'?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere comprender el estilo artístico de Van Gogh y su relación con otros movimientos artísticos.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cómo se conoce a la casa donde Van Gogh pintó 'La noche estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere analizar la obra de Van Gogh y su tema, así como comprender el contexto histórico en que se creó.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué pintor influenció a Van Gogh durante su tiempo en París?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "Esta pregunta requiere evaluar la importancia de la obra 'La noche estrellada' en el contexto del arte moderno.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál fue el nombre del lugar donde Van Gogh se refugió después de su período en la clínica?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimientos específicos sobre la vida y obra de Van Gogh, pero no es tan compleja que requiera análisis o evaluación crítica.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Quién fue el amigo de Van Gogh que se unió a él en Arles?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere conocimientos básicos sobre la vida y obra de Van Gogh, pero no es tan fácil que cualquier visitante pueda responderla.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Qué número de obras que se atribuyen a Van Gogh son consideradas dudosas o falsificaciones?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere conocimientos específicos sobre la obra de Van Gogh y su contexto, pero no es tan compleja que requiera análisis o evaluación crítica.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Cuál era el nombre del cuadro que pintó en Saint-Rémy-de-Provence?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere conocimientos básicos sobre la vida y obra de Van Gogh, pero no es tan fácil que cualquier visitante pueda responderla.",
+      "final_difficulty": 0.5
+    }
+  ]
+}

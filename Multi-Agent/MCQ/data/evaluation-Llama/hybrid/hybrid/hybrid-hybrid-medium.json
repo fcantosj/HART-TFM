@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "hybrid",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.55,
+    "level_match_pct": 92.3,
+    "total_questions": 13,
+    "level_matches": 12
+  },
+  "questions": [
+    {
+      "question": "¿En qué ciudad se ubicaba el sanatorio en donde Van Gogh fue internado?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué relación tiene la obra 'Almond Blossom' con el artista?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Cuál fue el título de un libro escrito por su hermana sobre él?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿En qué ciudad se ubicó el taller de pintura de Van Gogh en Francia?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Cuál es el título del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Qué enfermedad padeció Van Gogh durante su estancia en Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Qué movimiento artístico fue influenciado por las obras de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Cuántas obras de arte se cree que pintó Van Gogh en Auvers-sur-Oise?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Quién fue el amigo que le escribió a Theo sobre la depresión de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Quién fue el médico que trató a Van Gogh durante su estancia en Arles?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida y obra de Van Gogh, pero no es tan compleja que solo un experto pueda responderla.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿A qué período artístico perteneció Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimiento específico sobre el período artístico de Van Gogh, que no es algo que cualquier persona conoce automáticamente.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Quién escribió un libro sobre la vida de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere conocimiento específico sobre el libro escrito sobre la vida de Van Gogh, que no es algo que cualquier persona conoce automáticamente.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿A qué ciudad se mudó Van Gogh en 1888?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere conocimiento específico sobre la ciudad a la que se mudó Van Gogh en 1888, que no es algo que cualquier persona conoce automáticamente.",
+      "final_difficulty": 0.65
+    }
+  ]
+}

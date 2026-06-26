@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "bloom",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.544,
+    "level_match_pct": 33.3,
+    "total_questions": 9,
+    "level_matches": 3
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh se inspiró para crear algunas de sus obras más famosas?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprender la relación entre la enfermedad de Van Gogh y su arte, lo que implica analizar el impacto de su salud en sus obras.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué relación tiene la enfermedad de Van Gogh con su arte?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere analizar la influencia del trabajo de Van Gogh en el movimiento artístico Fauvismo, lo que implica comprender las conexiones entre diferentes estilos y movimientos artísticos.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿En qué año murió Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil de responder ya que se refiere a un hecho histórico bien conocido sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué movimiento artístico fue influenciado por el trabajo de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere comprender la relación entre el lugar donde vivió Van Gogh y su arte, lo que implica analizar cómo el entorno influyó en sus obras.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿En qué ciudad vivió Van Gogh durante un tiempo significativo?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere analizar la inspiración detrás de 'La noche estrellada', lo que implica comprender las conexiones entre el arte y su contexto.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿En qué lugar se inspiró para pintar 'La noche estrellada'?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere evaluar la enfermedad que padeció Van Gogh en su última etapa de vida, lo que implica comprender las consecuencias de su salud en su arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué enfermedad padeció Van Gogh en su última etapa de vida?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprender el movimiento artístico que rechazaba las técnicas tradicionales y enfatizaba el color y la expresión emotiva.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué movimiento artístico rechazaba las técnicas tradicionales y enfatizaba el color y la expresión emotiva?",
+      "cognitive_level": "create",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 1.0,
+      "reason": "La pregunta requiere crear una conexión entre las obras de Van Gogh y su período en Auvers-sur-Oise, lo que implica comprender la inspiración detrás de sus obras.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál de las siguientes obras es un ejemplo del período que pasó en Auvers-sur-Oise?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil de responder ya que se refiere a un hecho histórico bien conocido sobre Van Gogh.",
+      "final_difficulty": 0.2
+    }
+  ]
+}

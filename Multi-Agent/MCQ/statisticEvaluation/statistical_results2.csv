@@ -1,0 +1,55 @@
+methodology,prompt_type,test,statistic,pvalue,significant,interpretation,rho,strength
+role-based,bloom,One-way ANOVA,22.877,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+role-based,bloom,Kruskal-Wallis,33.3973,0.0,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+role-based,bloom,Dunn - easy vs medium,,0.125889,False,❌ easy y medium NO se distinguen bien,,
+role-based,bloom,Dunn - easy vs hard,,0.0,True,✅ easy y hard son significativamente distintos,,
+role-based,bloom,Dunn - medium vs hard,,0.021926,True,✅ medium y hard son significativamente distintos,,
+role-based,bloom,Spearman ρ,,0.0,True,✅ Correlación fuerte y significativa (ρ=0.564): el score sube consistentemente con el nivel.,0.5645,fuerte
+role-based,hybrid,One-way ANOVA,61.5739,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+role-based,hybrid,Kruskal-Wallis,56.295,0.0,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+role-based,hybrid,Dunn - easy vs medium,,3.7e-05,True,✅ easy y medium son significativamente distintos,,
+role-based,hybrid,Dunn - easy vs hard,,0.0,True,✅ easy y hard son significativamente distintos,,
+role-based,hybrid,Dunn - medium vs hard,,0.014993,True,✅ medium y hard son significativamente distintos,,
+role-based,hybrid,Spearman ρ,,0.0,True,✅ Correlación fuerte y significativa (ρ=0.683): el score sube consistentemente con el nivel.,0.6833,fuerte
+role-based,semantic,One-way ANOVA,21.083,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+role-based,semantic,Kruskal-Wallis,34.755,0.0,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+role-based,semantic,Dunn - easy vs medium,,0.004292,True,✅ easy y medium son significativamente distintos,,
+role-based,semantic,Dunn - easy vs hard,,0.0,True,✅ easy y hard son significativamente distintos,,
+role-based,semantic,Dunn - medium vs hard,,0.014522,True,✅ medium y hard son significativamente distintos,,
+role-based,semantic,Spearman ρ,,0.0,True,✅ Correlación fuerte y significativa (ρ=0.539): el score sube consistentemente con el nivel.,0.5391,fuerte
+few-shot,bloom,One-way ANOVA,1.9446,0.147417,False,❌ No hay diferencias significativas entre las medias de los niveles.,,
+few-shot,bloom,Kruskal-Wallis,5.7404,0.056687,False,❌ No hay diferencia significativa entre niveles (el evaluador NO discrimina bien).,,
+few-shot,bloom,Dunn - easy vs medium,,0.412289,False,❌ easy y medium NO se distinguen bien,,
+few-shot,bloom,Dunn - easy vs hard,,0.057715,False,❌ easy y hard NO se distinguen bien,,
+few-shot,bloom,Dunn - medium vs hard,,1.0,False,❌ medium y hard NO se distinguen bien,,
+few-shot,bloom,Spearman ρ,,0.018626,True,✅ Correlación débil y significativa (ρ=0.209): el score sube consistentemente con el nivel.,0.2094,débil
+few-shot,hybrid,One-way ANOVA,8.48,0.00038,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+few-shot,hybrid,Kruskal-Wallis,16.9921,0.000204,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+few-shot,hybrid,Dunn - easy vs medium,,0.426479,False,❌ easy y medium NO se distinguen bien,,
+few-shot,hybrid,Dunn - easy vs hard,,0.000142,True,✅ easy y hard son significativamente distintos,,
+few-shot,hybrid,Dunn - medium vs hard,,0.012161,True,✅ medium y hard son significativamente distintos,,
+few-shot,hybrid,Spearman ρ,,3.6e-05,True,✅ Correlación moderada y significativa (ρ=0.381): el score sube consistentemente con el nivel.,0.3813,moderada
+few-shot,semantic,One-way ANOVA,9.1926,0.000179,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+few-shot,semantic,Kruskal-Wallis,17.9112,0.000129,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+few-shot,semantic,Dunn - easy vs medium,,0.165929,False,❌ easy y medium NO se distinguen bien,,
+few-shot,semantic,Dunn - easy vs hard,,7.6e-05,True,✅ easy y hard son significativamente distintos,,
+few-shot,semantic,Dunn - medium vs hard,,0.027646,True,✅ medium y hard son significativamente distintos,,
+few-shot,semantic,Spearman ρ,,1.5e-05,True,✅ Correlación moderada y significativa (ρ=0.356): el score sube consistentemente con el nivel.,0.356,moderada
+hybrid,bloom,One-way ANOVA,21.7172,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+hybrid,bloom,Kruskal-Wallis,31.5718,0.0,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+hybrid,bloom,Dunn - easy vs medium,,0.704064,False,❌ easy y medium NO se distinguen bien,,
+hybrid,bloom,Dunn - easy vs hard,,0.0,True,✅ easy y hard son significativamente distintos,,
+hybrid,bloom,Dunn - medium vs hard,,0.001722,True,✅ medium y hard son significativamente distintos,,
+hybrid,bloom,Spearman ρ,,0.0,True,✅ Correlación moderada y significativa (ρ=0.483): el score sube consistentemente con el nivel.,0.4828,moderada
+hybrid,hybrid,One-way ANOVA,16.4736,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+hybrid,hybrid,Kruskal-Wallis,25.8945,2e-06,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+hybrid,hybrid,Dunn - easy vs medium,,0.002253,True,✅ easy y medium son significativamente distintos,,
+hybrid,hybrid,Dunn - easy vs hard,,2e-06,True,✅ easy y hard son significativamente distintos,,
+hybrid,hybrid,Dunn - medium vs hard,,0.51432,False,❌ medium y hard NO se distinguen bien,,
+hybrid,hybrid,Spearman ρ,,0.0,True,✅ Correlación moderada y significativa (ρ=0.435): el score sube consistentemente con el nivel.,0.4346,moderada
+hybrid,semantic,One-way ANOVA,24.5272,0.0,True,✅ Existe al menos una diferencia significativa entre las medias de los niveles.,,
+hybrid,semantic,Kruskal-Wallis,40.4772,0.0,True,✅ Los 3 niveles tienen distribuciones de dificultad distintas (el evaluador discrimina).,,
+hybrid,semantic,Dunn - easy vs medium,,0.240497,False,❌ easy y medium NO se distinguen bien,,
+hybrid,semantic,Dunn - easy vs hard,,0.0,True,✅ easy y hard son significativamente distintos,,
+hybrid,semantic,Dunn - medium vs hard,,0.000218,True,✅ medium y hard son significativamente distintos,,
+hybrid,semantic,Spearman ρ,,0.0,True,✅ Correlación fuerte y significativa (ρ=0.535): el score sube consistentemente con el nivel.,0.5354,fuerte

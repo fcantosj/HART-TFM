@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+*.log
+*.flag
+audioguide.wav
+Resources/
+
+# Local caches
+data/cache/
+cache/
+
+# Unity/editor local files
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# Large local models can be managed outside Git or with Git LFS if needed.
+*.onnx
+*.bin

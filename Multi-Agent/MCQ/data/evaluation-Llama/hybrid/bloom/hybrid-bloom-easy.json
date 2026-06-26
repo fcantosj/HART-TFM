@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "bloom",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.516,
+    "level_match_pct": 68.4,
+    "total_questions": 19,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre el año de nacimiento es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es la ciudad donde Van Gogh pintó 'Almond Blossom'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre la ciudad donde Van Gogh pintó 'Almond Blossom' es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el nombre del lugar donde Van Gogh se refugió para recuperarse?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta sobre el lugar donde Van Gogh se refugió para recuperarse es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es la técnica que Van Gogh utilizó en muchas de sus obras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta sobre la técnica que Van Gogh utilizó en muchas de sus obras es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál es la obra más famosa de Van Gogh que representa una casa?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta sobre la obra más famosa de Van Gogh que representa una casa es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta sobre a qué movimiento artístico perteneció Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh recibió su primer entrenamiento como artista?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta sobre el lugar donde Van Gogh recibió su primer entrenamiento como artista es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Quién fue el amigo de Van Gogh que se suicidó después de ayudarlo?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta sobre quién fue el amigo de Van Gogh que se suicidó después de ayudarlo es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Qué obra de arte es conocida por su vista del monte Saint-Victoire?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta sobre qué obra de arte es conocida por su vista del monte Saint-Victoire es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál es el nombre del libro escrito por Naifeh y Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre el nombre del libro escrito por Naifeh y Smith sobre la vida de Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el nombre del amigo de Van Gogh que lo apoyó en su arte?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar el nombre del amigo de Van Gogh, que es un hecho conocido por cualquier visitante.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿En qué región se encuentra la ciudad donde Van Gogh murió?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque solo requiere recordar la región donde Van Gogh murió, que es un hecho conocido por cualquier visitante.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el título de su obra más famosa, 'La noche estrellada'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque solo requiere recordar el título de la obra más famosa de Van Gogh, que es un hecho conocido por cualquier visitante.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué enfermedad sufrió durante su vida?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es media porque requiere comprender la enfermedad que sufrió Van Gogh, lo que implica un poco de conocimiento sobre su vida y obra.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Dónde está enterrado Vincent Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere comprender dónde está enterrado Van Gogh, lo que implica un poco de conocimiento sobre su vida y obra.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el nombre de la enfermedad que sufría Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es media porque requiere comprender el nombre de la enfermedad que sufría Van Gogh, lo que implica un poco de conocimiento sobre su vida y obra.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuántas obras de Van Gogh se encuentran en el Museo Kröller-Müller?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta es difícil porque requiere analizar la cantidad de obras de Van Gogh en el Museo Kröller-Müller, lo que implica un conocimiento detallado sobre su obra.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿En qué lugar se encuentra el Parque Nacional Vincent van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta es difícil porque requiere evaluar la ubicación del Parque Nacional Vincent van Gogh, lo que implica un conocimiento avanzado sobre su vida y obra.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál es el nombre del museo que alberga una gran colección de obras de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere aplicar el conocimiento sobre el museo que alberga una gran colección de obras de Van Gogh, lo que implica un poco de conocimiento sobre su vida y obra.",
+      "final_difficulty": 0.6
+    }
+  ]
+}

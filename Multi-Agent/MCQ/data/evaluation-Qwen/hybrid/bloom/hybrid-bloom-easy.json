@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "bloom",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.416,
+    "level_match_pct": 100.0,
+    "total_questions": 19,
+    "level_matches": 19
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es la ciudad donde Van Gogh pintó 'Almond Blossom'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el nombre del lugar donde Van Gogh se refugió para recuperarse?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es la técnica que Van Gogh utilizó en muchas de sus obras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál es la obra más famosa de Van Gogh que representa una casa?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh recibió su primer entrenamiento como artista?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Quién fue el amigo de Van Gogh que se suicidó después de ayudarlo?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Qué obra de arte es conocida por su vista del monte Saint-Victoire?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál es el nombre del libro escrito por Naifeh y Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el nombre del amigo de Van Gogh que lo apoyó en su arte?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿En qué región se encuentra la ciudad donde Van Gogh murió?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el título de su obra más famosa, 'La noche estrellada'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué enfermedad sufrió durante su vida?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde está enterrado Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre de la enfermedad que sufría Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántas obras de Van Gogh se encuentran en el Museo Kröller-Müller?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿En qué lugar se encuentra el Parque Nacional Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el nombre del museo que alberga una gran colección de obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho básico sobre la vida de Van Gogh, que cualquier visitante podría saber.",
+      "final_difficulty": 0.3
+    }
+  ]
+}

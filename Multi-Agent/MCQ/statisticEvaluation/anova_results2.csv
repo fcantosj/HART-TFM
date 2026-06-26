@@ -1,0 +1,5 @@
+level,methodology,prompt_type,interaction
+141.8485,1.951,2.6747,1.1406
+0.0,0.142621,0.069371,0.335831
+True,False,False,False
+✅ El nivel de dificultad tiene un efecto significativo sobre la dificultad.,❌ No se observa efecto significativo de la metodología.,❌ No se observa efecto significativo del tipo de prompt.,❌ No hay interacción significativa entre metodología y tipo de prompt.

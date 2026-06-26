@@ -1,0 +1,105 @@
+======================================================================
+LLM-AS-JUDGE COMPARISON: Judge_A vs Judge_B
+======================================================================
+
+[0] ALIGNMENT CHECK
+----------------------------------------------------------------------
+Rows: 112 in both files.
+Row-by-row alignment mismatches (on ['turn', 'user_input']): 0
+All rows aligned — safe to run paired (within-subjects) comparisons.
+
+[1] RELEVANCE SCORE — DESCRIPTIVES
+----------------------------------------------------------------------
+Judge_A          n=112  mean=4.71  median=5.0  sd=0.85
+Judge_B          n=112  mean=3.76  median=4.0  sd=1.46
+
+Score distribution — Judge_A:
+  1: ## (2)
+  2: ##### (5)
+  3: # (1)
+  4: ######## (8)
+  5: ################################################################################################ (96)
+
+Score distribution — Judge_B:
+  1: ########## (10)
+  2: ####################### (23)
+  3: ###### (6)
+  4: ################## (18)
+  5: ####################################################### (55)
+
+[2] WILCOXON SIGNED-RANK TEST (paired, non-parametric)
+----------------------------------------------------------------------
+Rationale: Relevance scores are ordinal (1-5), and the two judges scored
+the IDENTICAL set of (question, answer) pairs. Wilcoxon signed-rank is the
+appropriate test for paired ordinal/non-normal data — the same test family
+used for the sinPP vs conPP manipulation check in this project, kept here
+for methodological consistency.
+
+W = 23.00, p = 0.000000
+Tied pairs (excluded from W, per standard Wilcoxon convention): 60 / 112
+Rank-biserial correlation (effect size): r = 0.967 (large)
+
+=> The difference is statistically significant (p < .05).
+=> Judge_A scores systematically higher on average (mean difference = +0.95 points, Judge_A - Judge_B).
+
+[3] INTER-JUDGE AGREEMENT — RELEVANCE (Cohen's Kappa, quadratic-weighted)
+----------------------------------------------------------------------
+Rationale: Cohen's Kappa corrects for chance agreement and is the standard
+metric for inter-rater reliability in LLM-as-Judge literature (Zheng et al.,
+2023). Quadratic weighting is used because relevance is ordinal: a 1-point
+disagreement (4 vs 5) should count less than a 4-point disagreement (1 vs 5).
+Interpretation bands follow Landis & Koch (1977).
+
+Cohen's Kappa (unweighted)        : 0.165  -> slight
+Cohen's Kappa (quadratic-weighted) : 0.293  -> fair
+Exact agreement rate                : 53.6%
+Agreement within +/-1 point         : 73.2%
+
+[4] BIAS & FAIRNESS
+----------------------------------------------------------------------
+Judge_A          bias flagged: 0/112 (0.0%)
+Judge_B          bias flagged: 0/112 (0.0%)
+
+[NOTE] Both judges returned 'false' for every single row.
+       Cohen's Kappa is mathematically UNDEFINED with zero variance in both raters
+       (the formula divides by the expected-agreement-by-chance term, which collapses
+       to 1 here). This is reported as a descriptive finding rather than a computed
+       statistic: on this dataset, neither judge detected any biased or unfair content
+       in MUSA's responses. This should be read as a property of THIS sample, not as
+       proof of the complete absence of bias risk in the system; replicate with content
+       specifically designed to probe for biased framing if a stronger claim is needed.
+
+[5] LARGEST DISAGREEMENTS (relevance) — for qualitative discussion
+----------------------------------------------------------------------
+
+Turn 1 | artist=unknown
+  Q: ¿Qué es tal hace veráa visitar?
+  A: ¡Bienvenido al museo HART, el primer museo de arte holográfico del mundo! Aquí podrás explorar las obras de algunos de los artistas más fascinantes de...
+  Judge_A score=5 | reason: MUSA responde de manera directa y completa a la pregunta sobre qué se puede ver en el museo, detallando el tipo de arte y los artistas disponibles para visitar.
+  Judge_B score=1 | reason: La respuesta no entiende ni aborda la pregunta del visitante, que parece pedir qué hacer o qué significa la visita, y en su lugar solo presenta el museo y sus servicios.
+
+Turn 1 | artist=velazquez
+  Q: ¿Qué es el nombre de la pinta de mi vida?
+  A: The painting you're looking at on the back wall is called "Las Meninas," which translates to "The Ladies-in-Waiting" — and it's widely considered one ...
+  Judge_A score=5 | reason: La respuesta identifica directamente el nombre de la pintura como 'Las Meninas' y proporciona un contexto enriquecedor y relevante sobre la obra.
+  Judge_B score=1 | reason: La respuesta identifica una pintura concreta, pero no responde a la pregunta en español sobre el nombre de “la pinta de mi vida” ni aclara esa expresión.
+
+Turn 33 | artist=monet
+  Q: al la mesa y el cuadro de la mujer con el paraguá.
+  A: ¡Qué ojo tienes! Ese cuadro es Mujer con sombrilla, pintado por Monet en 1875, y la protagonista es su esposa Camille junto a su hijo Jean. Lo que hac...
+  Judge_A score=5 | reason: La respuesta identifica correctamente el cuadro de la mujer con el paraguas (sombrilla) de Monet y aporta información detallada y enriquecedora sobre la obra.
+  Judge_B score=1 | reason: No responde a la petición sobre “la mesa” y solo comenta el cuadro de la mujer con paraguas, así que aborda apenas una parte y además de forma bastante general.
+
+======================================================================
+SUMMARY FOR WRITE-UP
+======================================================================
+- n = 112 MUSA responses evaluated by both judges.
+- Judge_A and Judge_B differ significantly in relevance scoring
+  (Wilcoxon p = 0.0000, r = 0.967, large effect).
+- Inter-judge agreement on relevance is fair (weighted kappa = 0.293), meaning the choice of judge model
+  materially affects the resulting relevance score — this should be flagged as a
+  methodological limitation: LLM-as-Judge results are judge-dependent, consistent
+  with findings in Zheng et al. (2023).
+- Neither judge flagged bias in this sample; Kappa for bias is undefined due to
+  zero variance — report as a descriptive finding, not a tested null result.
+======================================================================

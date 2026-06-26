@@ -1,0 +1,22 @@
+{
+    "vangogh": [
+        "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+        "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890"
+    ],
+    "monet": [
+        "https://en.wikipedia.org/wiki/Claude_Monet"
+    ],
+    "dali": [
+        "https://en.wikipedia.org/wiki/Salvador_Dalí",
+        "https://www.salvador-dali.org/en/dali/"
+    ],
+    "kandinsky": [
+        "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+    ],
+    "velazquez": [
+        "https://en.wikipedia.org/wiki/Diego_Velázquez"
+    ],
+    "keith_haring": [
+        "https://en.wikipedia.org/wiki/Keith_Haring"
+    ]
+}

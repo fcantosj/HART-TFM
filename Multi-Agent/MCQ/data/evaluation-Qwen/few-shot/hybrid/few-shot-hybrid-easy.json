@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "hybrid",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.475,
+    "level_match_pct": 91.7,
+    "total_questions": 12,
+    "level_matches": 11
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre el año de nacimiento es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es su obra más famosa?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre la obra más famosa de Van Gogh es una información general conocida por cualquier visitante.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta sobre el movimiento artístico al que perteneció Van Gogh requiere una comprensión básica de la historia del arte.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Dónde se ubica la ciudad en la que Van Gogh pintó 'La noche estrellada'?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta sobre el lugar donde Van Gogh pintó 'La noche estrellada' requiere una comprensión básica de la geografía y las obras del artista.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué libro sobre la vida de Van Gogh fue escrito por Steven W. Naifeh y Gregory White Smith?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta sobre el libro escrito por Steven W. Naifeh y Gregory White Smith requiere la aplicación de conocimientos previos sobre la biografía del artista.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Dónde se encuentra la casa de Van Gogh en Arlés?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta sobre el lugar donde se encuentra la casa de Van Gogh en Arlés requiere la aplicación de conocimientos previos sobre la geografía y las obras del artista.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Dónde se encuentra la ciudad donde Van Gogh se refugió en busca de salud?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta sobre el lugar donde Van Gogh se refugió en busca de salud requiere la análisis de información previa y contexto.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál es el nombre de la obra de arte que representa una cama con un hombre durmiendo?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre el nombre de la obra que representa una cama con un hombre durmiendo es fácil y requiere solo recordar la información.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Cuántas pinturas atribuidas a Van Gogh se cree que son falsas?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre el número de pinturas atribuidas a Van Gogh que se cree que son falsas es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿En qué país nació Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre el país de nacimiento de Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál fue el nombre de la esposa de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere recordar el nombre de la esposa del artista, que es un hecho conocido por los visitantes con conocimientos generales sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Quién escribió una biografía sobre la vida y obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere comprender el contexto de la biografía escrita sobre Van Gogh, lo que puede ser un poco más desafiante para los visitantes que solo conocen las obras del artista.",
+      "final_difficulty": 0.5
+    }
+  ]
+}

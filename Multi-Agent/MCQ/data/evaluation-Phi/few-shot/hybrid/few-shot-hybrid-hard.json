@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "hybrid",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.51,
+    "level_match_pct": 100.0,
+    "total_questions": 10,
+    "level_matches": 10
+  },
+  "questions": [
+    {
+      "question": "¿Qué implicaría que Van Gogh haya estado en Arlés durante un período de 70 días?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál de las siguientes declaraciones sobre la obra de Van Gogh es más coherente con la información proporcionada?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el título de una de las obras más famosas de Van Gogh que se cree fue escrita en un momento de depresión?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué movimiento artístico rechazó el impresionismo?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué afirmó un crítico de arte sobre la obra \"La noche estrellada\"?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál de los siguientes autores escribió el libro 'La tristesse durera toujours' sobre Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿En qué año murió Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Qué tipo de enfermedad que padeció Van Gogh está bien documentado?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué crítico de arte mencionó que Van Gogh no habría podido crear tantos cuadros en tan poco tiempo?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

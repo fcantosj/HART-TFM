@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "semantic",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.446,
+    "level_match_pct": 92.3,
+    "total_questions": 13,
+    "level_matches": 12
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es su obra más famosa relacionada con la noche?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar una obra famosa de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere comprender el movimiento artístico al que perteneció Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué ciudad murió Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar la ciudad donde murió Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿En qué país nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar el país donde nació Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué fue su ocupación antes de dedicarse a la pintura?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere comprender la ocupación de Van Gogh antes de dedicarse a la pintura.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el nombre del amigo de Van Gogh que se suicidó?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere aplicar conocimientos sobre el amigo de Van Gogh que se suicidó.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué ciudad fue la última residencia de Van Gogh antes de su muerte?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar la ciudad donde fue la última residencia de Van Gogh antes de su muerte.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde se encuentra el museo más grande del mundo con obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar la ciudad donde se encuentra el museo más grande del mundo con obras de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué enfermedad padeció Van Gogh durante gran parte de su vida?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es fácil porque requiere evaluar la enfermedad que padeció Van Gogh durante gran parte de su vida.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué paisaje pintó Van Gogh en muchas de sus obras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho conocido sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde se encuentra la tumba de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho conocido sobre la ubicación de la tumba de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál de las siguientes fechas es incorrecta para una exhibición importante de su obra?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere recordar una fecha específica relacionada con la exhibición de su obra, lo que puede ser un poco más desafiante.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

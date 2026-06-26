@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "bloom",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.367,
+    "level_match_pct": 73.3,
+    "total_questions": 15,
+    "level_matches": 11
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el año en que nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde vivió Vincent van Gogh durante un período de su vida, donde produjo muchas de sus obras más famosas?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un lugar donde Van Gogh vivió.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el nombre del museo en Ámsterdam que tiene la mayor colección de obras de Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el nombre de un museo en Ámsterdam.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Dónde se encuentra el Van Gogh National Park?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar la ubicación de un parque.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el título del famoso cuadro que pintó van Gogh en 1888, representando una serie de flores amarillas?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el título de una obra de arte.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde se ubicaba la casa amarilla de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar la ubicación de una casa amarilla.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál fue el nombre de la casa en Arlés donde vivió Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el nombre de una casa en Arlés.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué estilo artístico se destacó en la obra de Vincent van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es media porque requiere comprender el estilo artístico de Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué año comenzó a trabajar en su famoso cuadro 'La casa amarilla'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un año en el que Van Gogh trabajó en una obra.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál fue el motivo principal de la hospitalización de Van Gogh en Saint-Rémy?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es difícil porque requiere evaluar la causa de la hospitalización de Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué país tiene un parque nacional dedicado a la vida y obra del artista Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho específico sobre el artista y su obra.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Quién es el artista conocido por sus obras como 'La noche estrellada' y 'El girasol'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere reconocer la obra del artista, pero no requiere análisis o comprensión profunda.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el título de la obra de arte que muestra una casa amarilla en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta es fácil porque solo requiere recordar el título de una obra del artista.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué fue su primer trabajo como artista?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere comprender la carrera y los inicios del artista, lo que la hace un poco más desafiante.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el título de la obra más famosa de Van Gogh que se puede encontrar en el Museo Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere analizar el contexto y las obras del artista para determinar la respuesta correcta.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "semantic",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.471,
+    "level_match_pct": 92.9,
+    "total_questions": 14,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿Cuántos años tenía Van Gogh cuando murió?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿En qué país nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho geográfico básico sobre el lugar de nacimiento de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué estilo artístico se asocia con Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere solo recordar un estilo artístico asociado con Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Dónde se encuentra la ciudad donde Van Gogh pasó su último período creativo?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere solo recordar un lugar donde Van Gogh pasó su último período creativo.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué es famosa su obra 'La noche estrellada' por?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es fácil porque requiere entender la fama de una obra de arte específica y su significado.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue su último lugar de residencia en Francia?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta es fácil porque requiere solo recordar un lugar de residencia en Francia de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Dónde se suicidó Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta es fácil porque requiere solo recordar un lugar donde se suicidó Van Gogh.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Qué artista le enseñó Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre la educación de Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué profesión eligió antes de dedicarse a la pintura?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre la profesión de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el nombre del médico que atendió a Van Gogh durante su estancia en Arles?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho biográfico básico sobre el médico que atendió a Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué ciudad visitó Van Gogh antes de suicidarse?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere solo recordar un hecho histórico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué ciudad es famosa por ser el lugar donde Van Gogh pintó 'La noche estrellada'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere solo recordar el lugar donde se pintó una de las obras más famosas de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cómo se llama el pintor que más influyó en la obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere comprender la influencia del arte de otro pintor en Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cómo se llama la ciudad donde Van Gogh pasó su infancia?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere solo recordar el lugar donde pasó su infancia Van Gogh.",
+      "final_difficulty": 0.2
+    }
+  ]
+}

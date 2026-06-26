@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "bloom",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.407,
+    "level_match_pct": 66.7,
+    "total_questions": 15,
+    "level_matches": 10
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el año en que nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere simplemente recordar un hecho histórico sobre el artista.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde vivió Vincent van Gogh durante un período de su vida, donde produjo muchas de sus obras más famosas?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta también es fácil de responder, ya que se trata de un lugar conocido por su conexión con Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el nombre del museo en Ámsterdam que tiene la mayor colección de obras de Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta es fácil, ya que se trata de un museo famoso en Ámsterdam.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Dónde se encuentra el Van Gogh National Park?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta es fácil, ya que se trata de un lugar conocido por su conexión con Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el título del famoso cuadro que pintó van Gogh en 1888, representando una serie de flores amarillas?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta es fácil, ya que se trata de un cuadro famoso de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde se ubicaba la casa amarilla de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta es fácil, ya que se trata de un lugar conocido por su conexión con Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre de la casa en Arlés donde vivió Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta es fácil, ya que se trata de un lugar conocido por su conexión con Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué estilo artístico se destacó en la obra de Vincent van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "Esta pregunta requiere una comprensión básica del estilo artístico de Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué año comenzó a trabajar en su famoso cuadro 'La casa amarilla'?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "Esta pregunta requiere una comprensión básica del contexto histórico de Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el motivo principal de la hospitalización de Van Gogh en Saint-Rémy?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.9,
+      "reason": "Esta pregunta requiere un análisis más profundo de la vida y obra de Van Gogh.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué país tiene un parque nacional dedicado a la vida y obra del artista Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque solo requiere recordar el país donde se encuentra un parque nacional dedicado a la vida y obra de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Quién es el artista conocido por sus obras como 'La noche estrellada' y 'El girasol'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es fácil porque solo requiere recordar el artista conocido por sus obras como 'La noche estrellada' y 'El girasol'.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el título de la obra de arte que muestra una casa amarilla en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque solo requiere recordar el título de la obra que muestra una casa amarilla en Arlés.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué fue su primer trabajo como artista?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta es media porque requiere entender el primer trabajo de Van Gogh como artista.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el título de la obra más famosa de Van Gogh que se puede encontrar en el Museo Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta es media porque requiere entender el título de la obra más famosa de Van Gogh que se puede encontrar en el Museo Van Gogh.",
+      "final_difficulty": 0.6
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "hybrid",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.391,
+    "level_match_pct": 60.9,
+    "total_questions": 23,
+    "level_matches": 14
+  },
+  "questions": [
+    {
+      "question": "¿Dónde se encuentra el Van Gogh National Park?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué ciudad fue un lugar importante en la vida de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere comprender el contexto geográfico de la vida y obra de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el año en que se cree que nació Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué era la principal causa de su enfermedad?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere comprender la relación entre la salud de Van Gogh y su arte.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál fue el último lugar donde Van Gogh pintó antes de morir?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre del parque nacional en honor a Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere comprender el contexto geográfico de la vida y obra de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el título de la obra creada por Van Gogh en Saintes-Maries-de-la-Mer?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Quién escribió el libro 'Van Gogh: The Life'?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere comprender la relación entre la salud de Van Gogh y su arte.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué pintura de Van Gogh muestra el título 'El Poema que Inspiró una Pintura'?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar un hecho biográfico básico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuántos años duró la estancia de Van Gogh en Arle?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere comprender el contexto geográfico de la vida y obra de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué estilo artístico se asocia con la obra de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar la información básica sobre el estilo artístico de Van Gogh, que es un conocimiento generalizado.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el nombre del libro escrito por Ronald Pickvance sobre la obra de Van Gogh en Arle?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere recordar el título del libro escrito por Ronald Pickvance sobre la obra de Van Gogh en Arles, que es un conocimiento específico pero fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué región geográfica es conocida por ser el lugar de nacimiento del artista Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere recordar la región geográfica de nacimiento del artista Vincent van Gogh, que es un conocimiento generalizado.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿En qué país nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere recordar el país de nacimiento del artista Vincent van Gogh, que es un conocimiento generalizado.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál fue el nombre del psiquiatra que trató a Van Gogh en Saint-Rémy?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere recordar el nombre del psiquiatra que trató a Van Gogh en Saint-Rémy, que es un conocimiento específico pero accesible con atención.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué es el nombre del libro que narra la vida de Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere recordar el título del libro que narra la vida de Vincent van Gogh, que es un conocimiento generalizado.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el primer nombre de Vincent van Gogh antes de convertirse en artista?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere recordar el primer nombre de Vincent van Gogh antes de convertirse en artista, que es un conocimiento específico pero fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde vivió durante un tiempo con su amigo Paul Gauguin?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere recordar el lugar donde vivió durante un tiempo con su amigo Paul Gauguin, que es un conocimiento específico pero accesible con atención.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué fue el tema principal de su obra 'La noche estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere analizar el tema principal de la obra 'La noche estrellada', que es un conocimiento específico y desafiante.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuántos años estuvo en la casa de salud de Saint-Rémy?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere evaluar la duración del tiempo que Van Gogh estuvo en la casa de salud de Saint-Rémy, que es un conocimiento específico y desafiante.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre del cuadro famoso que representa una vista de la ciudad de Nuenen?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar el nombre del cuadro famoso de Vincent van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es la ocupación del autor de las obras que forman parte del Van Gogh National Park?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque solo requiere recordar la ocupación del autor de las obras que forman parte del Van Gogh National Park.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántas obras de arte se cree que fueron creadas por Vincent van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere comprender la cantidad de obras de arte creadas por Vincent van Gogh.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

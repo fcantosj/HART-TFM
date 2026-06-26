@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "bloom",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.463,
+    "level_match_pct": 56.2,
+    "total_questions": 16,
+    "level_matches": 9
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre el año de nacimiento es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el movimiento artístico al que perteneció Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta sobre el movimiento artístico al que perteneció Van Gogh requiere una comprensión básica de su estilo y época.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántas obras de arte se cree que Van Gogh pintó en Auvers-sur-Oise?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta sobre la cantidad de obras pintadas en Auvers-sur-Oise es una información fácilmente accesible y no requiere análisis.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál es su obra más famosa que representa la vista de una noche estrellada?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta sobre la obra más famosa de Van Gogh que representa una noche estrellada requiere conocimiento específico y comprensión del estilo.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué ciudad se encuentra el museo que exhibe su trabajo?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta sobre la ciudad donde se encuentra el museo que exhibe su trabajo es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el nombre del museo que se encuentra en Amsterdam y cuenta con las obras más importantes de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta sobre el nombre del museo en Amsterdam que cuenta con las obras más importantes de Van Gogh requiere conocimiento específico y comprensión del contexto.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿A qué ciudad se mudó Vincent van Gogh en 1888?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta sobre la ciudad a la que se mudó Van Gogh en 1888 es una información fácilmente accesible y no requiere análisis.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál es el nombre del lugar donde Van Gogh se refugió para tratar su enfermedad?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta sobre el lugar donde Van Gogh se refugió para tratar su enfermedad requiere conocimiento específico y comprensión del contexto.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre del amigo que le escribió cartas a Van Gogh para ayudarlo en su enfermedad?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta sobre el amigo que le escribió cartas a Van Gogh para ayudarlo en su enfermedad requiere conocimiento específico y comprensión del contexto.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál fue el principal tratamiento médico que recibió para su enfermedad mental?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta sobre el principal tratamiento médico que recibió para su enfermedad mental requiere análisis y comprensión del contexto histórico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿En qué localidad murió Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un hecho biográfico sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre de la enfermera que cuidó a Van Gogh en Auvers-sur-Oise?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el nombre de una enfermera que cuidó a Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el apodo que le dieron a Van Gogh en la comunidad de Saint-Rémy?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar un apodo que le dieron a Van Gogh en la comunidad de Saint-Rémy.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué fue la enfermedad que sufrió Vincent Van Gogh durante su estancia en Saint-Rémy-de-Provence?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar una enfermedad que sufrió Van Gogh.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿A qué institución pertenece la exposición que presentó las obras de Van Gogh en Arlés?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere entender el contexto de la exposición y su relación con Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿En qué país se encuentra la ciudad donde Van Gogh pasó sus últimos días?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es media porque requiere entender el contexto geográfico de la vida y muerte de Van Gogh.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

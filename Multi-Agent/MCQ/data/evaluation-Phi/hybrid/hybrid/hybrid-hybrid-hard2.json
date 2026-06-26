@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "hybrid",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.667,
+    "level_match_pct": 73.3,
+    "total_questions": 15,
+    "level_matches": 11
+  },
+  "questions": [
+    {
+      "question": "Si Van Gogh vivía en la actualidad, ¿qué tipo de arte probablemente crearía?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere analizar la obra de Van Gogh y comprender su estilo artístico, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "Un crítico de arte diría que esta obra es una representación del caos y la desesperanza porque...",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere evaluar la autenticidad de las obras de Van Gogh y comprender el contexto histórico, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "Si Van Gogh utilizó colores vibrantes y expresivos en sus obras, ¿qué implica sobre su estilo artístico?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere aplicar conocimientos sobre el estilo artístico de Van Gogh y su relación con otros movimientos artísticos, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué tipo de enfermedad se cree que padeció Van Gogh durante su estancia en el hospital de Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere comprender el contexto histórico y la relación de Van Gogh con su hermana Theo, lo que es accesible para un visitante interesado en el arte.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué regaló Van Gogh a su hermana Theo durante su estancia en el hospital de Saint-Rémy?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.0,
+      "reason": "Esta pregunta requiere recordar la enfermedad que se cree que padeció Van Gogh, lo que es accesible para un visitante con conocimientos generales sobre el artista.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántas obras de Van Gogh se cree que han sido falsificadas o no son auténticas?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere evaluar la autenticidad de las obras de Van Gogh y comprender el contexto histórico, lo que la hace muy difícil para un visitante genérico.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Qué crítico de arte hizo una afirmación sobre la autenticidad de algunas obras de Van Gogh en 1997?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere analizar la obra de Van Gogh y comprender su estilo artístico, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué año se publicó el libro 'La vida de Vincent van Gogh' del autor Martin Gayford?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere aplicar conocimientos sobre el estilo artístico de Van Gogh y su relación con otros movimientos artísticos, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué movimiento artístico se considera que Van Gogh contribuyó con sus obras?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere evaluar la autenticidad de las obras de Van Gogh y comprender el contexto histórico, lo que la hace difícil para un visitante genérico.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué crítico de arte fue uno de los primeros en reconocer la genialidad de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere comprender el contexto histórico y la relación de Van Gogh con su hermana Theo, lo que es accesible para un visitante interesado en el arte.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el nombre de la persona que se cree que inspiró a Van Gogh para pintar su famosa obra 'La noche estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la relación entre Van Gogh y su obra 'La noche estrellada', así como identificar a la persona que se cree inspiró al artista. Esto implica una comprensión más profunda de la vida y obra del artista.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál es el nombre del museo que alberga la mayor colección de obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere recordar el nombre del museo que alberga la mayor colección de obras de Van Gogh, lo cual puede ser un hecho difícil de recordar para alguien sin conocimientos previos.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Quién fue el amigo y mentor que tuvo una gran influencia en la vida y obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere comprender la influencia de Paul Gauguin en la vida y obra de Van Gogh, lo cual implica una comprensión más profunda del contexto histórico y artístico.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál de las siguientes afirmaciones sobre la enfermedad de Van Gogh es más coherente con su historial clínico?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la coherencia de las afirmaciones sobre la enfermedad de Van Gogh con su historial clínico, lo cual implica una comprensión más profunda del tema.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué período artístico se caracteriza por la exploración de temas como el sufrimiento y la soledad en las obras de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere aplicar el conocimiento sobre los períodos artísticos a la obra de Van Gogh, lo cual puede ser un poco desafiante para alguien sin conocimientos previos.",
+      "final_difficulty": 0.5
+    }
+  ]
+}

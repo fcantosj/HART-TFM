@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "bloom",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.555,
+    "level_match_pct": 70.0,
+    "total_questions": 10,
+    "level_matches": 7
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó su infancia?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la vida de Van Gogh, como su infancia y lugares donde vivió.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué relación tiene la obra 'La noche estrellada' con el período de vida de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la obra de Van Gogh, como su relación con el período de vida del artista y lugares donde pintó.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿A qué ciudad se mudó Van Gogh en 1888?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la vida de Van Gogh, como lugares donde se mudó.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Cuál es el nombre del museo donde se encuentra la mayoría de las obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere conocimientos generales sobre el arte y los museos donde se encuentran las obras de Van Gogh.",
+      "final_difficulty": 0.35
+    },
+    {
+      "question": "¿Qué movimiento artístico se caracterizó por la búsqueda de emociones y sentimientos?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre el movimiento artístico y la obra de Van Gogh.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué tipo de enfermedad fue diagnosticada a Van Gogh durante su vida?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la enfermedad que sufrió Van Gogh y su relación con sus obras.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál es el título de una de sus obras más famosas, creada en 1889?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la obra de Van Gogh y su título.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿A qué país se le atribuye el origen de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.8,
+      "reason": "Esta pregunta requiere conocimientos generales sobre el país de origen de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó sus últimos días?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la vida de Van Gogh y lugares donde pasó sus últimos días.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál es uno de los lugares donde pintó la obra 'La noche estrellada'?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimientos específicos sobre la obra de Van Gogh y lugares donde pintó.",
+      "final_difficulty": 0.5
+    }
+  ]
+}

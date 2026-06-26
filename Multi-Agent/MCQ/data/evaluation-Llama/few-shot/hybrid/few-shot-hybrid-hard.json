@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "hybrid",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.75,
+    "level_match_pct": 100.0,
+    "total_questions": 10,
+    "level_matches": 10
+  },
+  "questions": [
+    {
+      "question": "¿Qué implicaría que Van Gogh haya estado en Arlés durante un período de 70 días?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la información proporcionada y aplicar conocimientos sobre el arte de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál de las siguientes declaraciones sobre la obra de Van Gogh es más coherente con la información proporcionada?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluar la coherencia entre la información proporcionada y las declaraciones sobre la obra de Van Gogh.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el título de una de las obras más famosas de Van Gogh que se cree fue escrita en un momento de depresión?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar el título de una de las obras más famosas de Van Gogh y su relación con un momento de depresión.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Qué movimiento artístico rechazó el impresionismo?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere aplicar conocimientos sobre el movimiento artístico que rechazó el impresionismo.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere recordar la afiliación de Van Gogh con un movimiento artístico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué afirmó un crítico de arte sobre la obra \"La noche estrellada\"?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la afirmación de un crítico de arte sobre la obra 'La noche estrellada'.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál de los siguientes autores escribió el libro 'La tristesse durera toujours' sobre Van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la coherencia entre la información proporcionada y las declaraciones sobre el autor del libro 'La tristesse durera toujours'.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿En qué año murió Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere recordar el año de muerte de Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué tipo de enfermedad que padeció Van Gogh está bien documentado?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la enfermedad que padeció Van Gogh y su relación con su arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué crítico de arte mencionó que Van Gogh no habría podido crear tantos cuadros en tan poco tiempo?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluar la coherencia entre la información proporcionada y las declaraciones sobre el crítico de arte que mencionó que Van Gogh no habría podido crear tantos cuadros en tan poco tiempo.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

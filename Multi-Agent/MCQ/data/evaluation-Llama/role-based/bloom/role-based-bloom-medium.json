@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "bloom",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.564,
+    "level_match_pct": 57.1,
+    "total_questions": 7,
+    "level_matches": 4
+  },
+  "questions": [
+    {
+      "question": "¿Qué relación existe entre la obra de Van Gogh y su experiencia en el sur de Francia?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere comprender la relación entre la obra de Van Gogh y su experiencia en el sur de Francia, lo que implica analizar el contexto histórico y artístico.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿A qué ciudad se mudó Vincent van Gogh en mayo de 1886 para trabajar como pastor?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere recordar la ciudad a la que se mudó Van Gogh en mayo de 1886, lo que es un hecho histórico conocido.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Qué número de obras se atribuyen a Van Gogh, pero que algunos expertos consideran como posibles falsificaciones?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere analizar la cantidad de obras atribuidas a Van Gogh y considerar las posibles falsificaciones, lo que implica evaluar información.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Dónde se cree que nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere recordar el lugar de nacimiento de Van Gogh, lo que es un hecho histórico conocido.",
+      "final_difficulty": 0.35
+    },
+    {
+      "question": "¿En qué ciudad se encontraba el albergue para pobres donde Van Gogh trabajó como pastor?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere comprender el contexto en el que Van Gogh trabajó como pastor, lo que implica analizar la información.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué estilo artístico se asocia con la obra de Vincent van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere evaluar el estilo artístico asociado con la obra de Van Gogh, lo que implica considerar diferentes estilos y sus características.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿En qué año se mudó Vincent van Gogh a Arles, lugar donde desarrollaría una de sus fases más creativas?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere analizar la fecha en que Van Gogh se mudó a Arles, lo que implica evaluar información y considerar diferentes fechas.",
+      "final_difficulty": 0.6
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "bloom",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.723,
+    "level_match_pct": 92.3,
+    "total_questions": 13,
+    "level_matches": 12
+  },
+  "questions": [
+    {
+      "question": "¿Cómo se relaciona la enfermedad de Vincent van Gogh con su producción artística en Arles?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la relación entre la enfermedad de Van Gogh y su producción artística en Arles, lo que implica comprender el contexto histórico y psicológico detrás de sus obras.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "Un crítico de arte diría que la obra 'La noche estrellada' es una representación poética de la soledad porque...",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la representación poética de la soledad en 'La noche estrellada', lo que implica comprender el significado y la intención detrás de la obra.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué país fue donde Vincent van Gogh pasó su infancia?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere recordar el país donde Van Gogh pasó su infancia.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál de las siguientes descripciones es más coherente con la obra 'El jardín de los tulipanes' de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere aplicar la descripción de 'El jardín de los tulipanes' a las características de la obra, lo que implica comprender el estilo y la intención detrás del cuadro.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "Según el texto, en qué lugar Van Gogh estuvo antes de su muerte",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere evaluar el lugar donde Van Gogh estuvo antes de su muerte, lo que implica comprender el contexto histórico y la importancia del lugar en su vida.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "Un crítico de arte diría que \"La Cama\" de Van Gogh es un ejemplo de expresionismo debido a su uso exagerado y emocional de los colores.",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar el uso exagerado y emocional de los colores en 'La Cama', lo que implica comprender el estilo y la intención detrás del cuadro.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "Un crítico de arte diría que 'La cama' es una obra importante porque...?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la importancia de 'La Cama' en el contexto del arte de Van Gogh, lo que implica comprender su estilo y su intención detrás del cuadro.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "Si Van Gogh escribió que 'la tristeza durará siempre', ¿qué implica sobre su visión del arte y la vida",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere aplicar la visión de Van Gogh sobre el arte y la vida a su obra, lo que implica comprender su estilo y su intención detrás del cuadro.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "Un crítico de arte diría que 'La Cama' (1889) es un ejemplo de la influencia del impresionismo en Van Gogh porque... ",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la influencia del impresionismo en 'La Cama', lo que implica comprender el estilo y la intención detrás del cuadro.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué conclusión se puede sacar sobre el estado mental de Van Gogh si sabemos que escribió cartas que expresaban su lucha contra la depresión y la melancolía?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere evaluar el estado mental de Van Gogh a partir de sus cartas, lo que implica comprender su estilo y su intención detrás del cuadro.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Qué crítica del arte dirías que esta obra es 'El Café de la Noche' porque...",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere una comprensión profunda de la obra y su contexto, así como la capacidad de evaluar críticamente las características estilísticas y emocionales.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué implica sobre la relación entre la salud mental y la productividad artística de Van Gogh si se considera que 'La misère ne finira jamais'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la relación entre la salud mental de Van Gogh y su producción artística, lo que implica considerar múltiples factores y contextos.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué se puede inferir sobre la salud mental de Van Gogh durante su estancia en Auvers-sur-Oise, considerando que produjo un número elevado de obras en un período de tiempo relativamente corto?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluar la salud mental de Van Gogh durante su estancia en Auvers-sur-Oise, lo que implica considerar múltiples factores y contextos.",
+      "final_difficulty": 0.9
+    }
+  ]
+}

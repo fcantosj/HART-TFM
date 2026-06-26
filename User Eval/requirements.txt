@@ -1,0 +1,5 @@
+pandas
+scipy
+pingouin
+matplotlib
+openpyxl

@@ -1,0 +1,72 @@
+{
+  "trivia": [
+    {
+      "question": "Which artist is known for painting 'No. 61 (Rust and Blue)'?",
+      "options": [
+        {
+          "correct": true,
+          "choice": "Mark Rothko"
+        },
+        {
+          "correct": false,
+          "choice": "Pablo Picasso"
+        },
+        {
+          "correct": false,
+          "choice": "Claude Monet"
+        }
+      ]
+    },
+    {
+      "question": "In what year did the artist create 'No. 14, 1960 (Rust and Blue)'?",
+      "options": [
+        {
+          "correct": true,
+          "choice": "1957"
+        },
+        {
+          "correct": false,
+          "choice": "1945"
+        },
+        {
+          "correct": false,
+          "choice": "1985"
+        }
+      ]
+    },
+    {
+      "question": "Where is Mark Rothko's work 'Seagram Murals' located?",
+      "options": [
+        {
+          "correct": true,
+          "choice": "The Tate Modern"
+        },
+        {
+          "correct": false,
+          "choice": "The Museum of Modern Art"
+        },
+        {
+          "correct": false,
+          "choice": "The National Gallery"
+        }
+      ]
+    },
+    {
+      "question": "Which style of art is often associated with Mark Rothko?",
+      "options": [
+        {
+          "correct": true,
+          "choice": "Abstract Expressionism"
+        },
+        {
+          "correct": false,
+          "choice": "Pop Art"
+        },
+        {
+          "correct": false,
+          "choice": "Impressionism"
+        }
+      ]
+    }
+  ]
+}

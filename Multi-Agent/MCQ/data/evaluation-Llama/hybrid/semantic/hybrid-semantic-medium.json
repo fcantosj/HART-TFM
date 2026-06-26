@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "semantic",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.5,
+    "level_match_pct": 58.3,
+    "total_questions": 12,
+    "level_matches": 7
+  },
+  "questions": [
+    {
+      "question": "¿En qué país nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimiento básico sobre la vida de Van Gogh, pero no es tan fácil como preguntar su año de nacimiento.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue la enfermedad que sufrió Van Gogh durante su vida?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprensión del estilo artístico de Van Gogh y su relación con el movimiento fauvista.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué estilo artístico desarrolló Van Gogh en su época en Arlés?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere aplicación del conocimiento sobre la vida de Van Gogh y su relación con el hospital de Saint-Rémy.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh se quedó para tratar su enfermedad?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere análisis del contexto histórico y la relación entre Van Gogh y el hospital de Saint-Rémy.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿A qué ciudad se mudó Van Gogh para aprender el arte del grabado?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil ya que se refiere a un hecho conocido sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuántos años vivió Van Gogh después de su ingreso en el hospital de Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprensión del objetivo principal de los impresionistas y postimpresionistas.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el objetivo principal de los impresionistas y postimpresionistas en su arte?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere aplicación del conocimiento sobre la vida de Van Gogh y su relación con el número de obras auténticas.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuántas obras de Van Gogh se cree que son auténticas?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere análisis del contexto histórico y la relación entre Van Gogh y el movimiento postimpresionista.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿A qué movimiento artístico se refiere la obra 'La noche estrellada'?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluación del contexto histórico y la relación entre Van Gogh y el lugar de nacimiento.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿En qué región de los Países Bajos nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil ya que se refiere a un hecho conocido sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Quién fue su amigo y admirador, quien se convirtió en uno de sus modelos?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere conocimiento específico sobre la relación entre Van Gogh y otros artistas, lo que la hace accesible pero desafiante para un visitante con atención a las obras y contexto adicional.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué libro de Van Gogh trata sobre la vida de un campesino?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere conocimiento específico sobre la obra de Van Gogh, pero no es tan desafiante como la primera pregunta.",
+      "final_difficulty": 0.45
+    }
+  ]
+}

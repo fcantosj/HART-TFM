@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "bloom",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.771,
+    "level_match_pct": 100.0,
+    "total_questions": 14,
+    "level_matches": 14
+  },
+  "questions": [
+    {
+      "question": "¿Qué implica que Van Gogh haya pasado 70 días en Auvers-sur-Oise antes de su muerte?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere analizar la información proporcionada y hacer una inferencia sobre la importancia del color en las obras de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué se puede inferir sobre la importancia del color en las obras de Van Gogh si se sabe que utilizaba colores vivos y expresivos?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar el resultado final del conflicto entre Van Gogh y Paul Gauguin.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh recibió su primer entrenamiento artístico?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere analizar el significado detrás de La noche estrellada y evaluar la respuesta correcta.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál fue el resultado final del conflicto entre Van Gogh y Paul Gauguin?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere evaluar el crítico de arte que diría que 'La noche estrellada' es una obra maestra del postimpresionismo.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál es el significado detrás de La noche estrellada?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere analizar el estilo de Van Gogh y evaluar qué movimiento artístico es más cercano.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué crítico de arte diría que 'La noche estrellada' (1889) es una obra maestra del postimpresionismo porque...",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la ciudad donde Van Gogh se estableció en 1888.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál de los siguientes movimientos artísticos es más cercano al estilo de Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere analizar la interpretación de Van Gogh como un artista que buscaba capturar las sensaciones y los sentimientos.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿En qué ciudad se estableció Van Gogh en 1888 para trabajar en su serie de obras 'Los jardines de Arlés'?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere evaluar el lugar donde Van Gogh fue para recibir tratamiento por su enfermedad mental.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué crítico de arte es conocido por su interpretación de Van Gogh como un artista que buscaba capturar las sensaciones y los sentimientos en lugar de la realidad objetiva?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la importancia del color en las obras de Van Gogh y evaluar la respuesta correcta.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿A qué lugar se cree que Van Gogh fue para recibir tratamiento por su enfermedad mental?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere evaluar el crítico de arte que diría que 'La noche estrellada' es una obra maestra del postimpresionismo.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿A qué movimiento artístico pertenecía la obra 'El alba' de Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento específico de la obra 'El alba' y su relación con el movimiento postimpresionista, lo que hace que sea difícil para alguien sin experiencia previa en arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el nombre del lugar donde Van Gogh residió durante su estancia en Auvers-sur-Oise?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento específico de la ubicación geográfica donde Van Gogh residió durante su estancia en Auvers-sur-Oise, lo que hace que sea difícil para alguien sin experiencia previa en arte.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre del crítico que sostuvo que Van Gogh tenía un estilo único y no podría ser copiado?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere un conocimiento específico de la crítica que sostuvo que Van Gogh tenía un estilo único y no podría ser copiado, lo que hace que sea difícil para alguien sin experiencia previa en arte.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "Van Gogh se vio influenciado por el movimiento de la 'Joven Escuela Holandesa' y sus obras reflejan esta influencia?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere un conocimiento específico de la influencia del movimiento de la 'Joven Escuela Holandesa' en las obras de Van Gogh, lo que hace que sea difícil para alguien sin experiencia previa en arte.",
+      "final_difficulty": 0.6
+    }
+  ]
+}

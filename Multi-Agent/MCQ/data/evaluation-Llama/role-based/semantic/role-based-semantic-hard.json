@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "semantic",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.764,
+    "level_match_pct": 100.0,
+    "total_questions": 14,
+    "level_matches": 14
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el lugar donde Vincent van Gogh pasó su infancia y adolescencia?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué fue el período de la vida de Van Gogh en que experimentó un cambio significativo en su arte?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuántos cuadros de Van Gogh se cree que pueden ser falsificaciones?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Quién escribió un libro sobre la vida y el arte de Van Gogh llamado 'Van Gogh: The Life'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál era el título de su famoso cuadro de una casa amarilla en Arlés?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Dónde se encuentra la casa de Van Gogh en Arlés?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el nombre de la enfermera que cuidó a Van Gogh en Auvers-sur-Oise?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.8,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Qué estilo artístico se asocia con la obra de Vincent van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.9,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué ciudad es considerada el lugar de nacimiento de la carrera artística de Vincent van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 1.0,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue la enfermedad principal diagnosticada a Vincent Van Gogh durante su vida?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere un conocimiento específico de la vida y obra de Van Gogh, así como una comprensión del contexto histórico en el que se desarrolló su arte.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el último lugar donde Vincent Van Gogh se hospedó antes de su muerte?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimiento específico sobre la vida de Van Gogh, incluyendo su último lugar de residencia antes de morir.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué pintor influyó en el estilo y la técnica de Vincent van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere comprensión del estilo y la técnica de Van Gogh, así como su influencia en otros artistas.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el nombre del médico que atendió a Vincent van Gogh en su última enfermedad?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere conocimiento específico sobre el médico que atendió a Van Gogh en su última enfermedad.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál fue el nombre del médico que atendió a Van Gogh en Arles?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere conocimiento específico sobre el médico que atendió a Van Gogh en Arles.",
+      "final_difficulty": 0.8
+    }
+  ]
+}

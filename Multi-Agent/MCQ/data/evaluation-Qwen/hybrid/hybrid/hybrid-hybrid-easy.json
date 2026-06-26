@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "hybrid",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.45,
+    "level_match_pct": 81.2,
+    "total_questions": 16,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿En qué ciudad murió Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el título de la obra más conocida de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántos años vivió Van Gogh antes de morir?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es el estilo artístico en el que se centró la obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere comprender el estilo artístico de Van Gogh, pero la respuesta es bastante conocida.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué ciudad se encontraba la clínica donde se trataba a Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque solo requiere recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué trastorno psicológico padeció Van Gogh durante su vida?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere comprender el trastorno psicológico que padeció Van Gogh, pero la respuesta es bastante conocida.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuántas semanas estuvo en la clínica de Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta es fácil porque requiere comprender el tiempo que pasó en la clínica de Saint-Rémy, pero la respuesta es bastante conocida.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Quién escribió un libro sobre la vida de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere aplicar el conocimiento sobre la vida de Van Gogh para encontrar al autor del libro, pero la respuesta es bastante conocida.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿En qué año se publicó el libro de Steven W. Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es fácil porque requiere aplicar el conocimiento sobre la vida de Van Gogh para encontrar el año en que se publicó el libro, pero la respuesta es bastante conocida.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué fue su profesión?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque solo requiere recordar un hecho básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuál es el nombre del libro escrito por Steven Naifeh y Gregory White Smith sobre Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el título de un libro sobre Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde se exponen algunas de sus obras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el nombre de un museo donde se exponen obras de Van Gogh.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿A qué estilo artístico se refiere el movimiento postimpresionista?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta es media porque requiere comprender el estilo artístico al que se refiere el movimiento postimpresionista.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿A quién se le atribuye la afirmación 'La misère ne finira jamais'?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta es media porque requiere comprender a quién se le atribuye la afirmación 'La misère ne finira jamais'.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué institución publicó el artículo 'Vincent van Gogh's illness: a case record' en 1947?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta es difícil porque requiere analizar la institución que publicó el artículo 'Vincent van Gogh's illness: a case record' en 1947.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿En qué año murió el hermano de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere simplemente recordar el año de muerte del hermano de Van Gogh.",
+      "final_difficulty": 0.2
+    }
+  ]
+}

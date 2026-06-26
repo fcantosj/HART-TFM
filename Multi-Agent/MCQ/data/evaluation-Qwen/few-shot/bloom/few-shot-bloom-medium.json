@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "bloom",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.585,
+    "level_match_pct": 70.0,
+    "total_questions": 10,
+    "level_matches": 7
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó su infancia?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprender la relación entre el lugar donde Van Gogh pasó su infancia y su obra 'La noche estrellada'. Esto implica analizar información previa sobre la vida del artista y sus obras.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué relación tiene la obra 'La noche estrellada' con el período de vida de Van Gogh?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere aplicar conocimientos previos sobre la vida de Van Gogh y sus obras para determinar el lugar donde se inspiró 'La noche estrellada'. Esto implica analizar información previa y hacer una conexión lógica.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿A qué ciudad se mudó Van Gogh en 1888?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere recordar el lugar donde Van Gogh se mudó en 1888, lo que implica tener conocimientos previos sobre la vida del artista.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Cuál es el nombre del museo donde se encuentra la mayoría de las obras de Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar información previa sobre el movimiento artístico al que pertenecía Van Gogh y sus características para determinar la respuesta correcta.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué movimiento artístico se caracterizó por la búsqueda de emociones y sentimientos?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprender el tipo de enfermedad que afectó a Van Gogh durante su vida, lo que implica analizar información previa sobre la salud del artista.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué tipo de enfermedad fue diagnosticada a Van Gogh durante su vida?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluar la relación entre el título de una de las obras más famosas de Van Gogh y su creación en 1889, lo que implica analizar información previa sobre la obra y sus características.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál es el título de una de sus obras más famosas, creada en 1889?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere recordar el país de origen de Van Gogh, lo que implica tener conocimientos previos sobre la vida del artista.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿A qué país se le atribuye el origen de Van Gogh?",
+      "cognitive_level": "create",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere crear una conexión entre el lugar donde Van Gogh pasó sus últimos días y la obra 'La noche estrellada', lo que implica analizar información previa y hacer una inferencia lógica.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh pasó sus últimos días?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere aplicar conocimientos previos sobre la vida de Van Gogh y sus obras para determinar el lugar donde pintó 'La noche estrellada'. Esto implica analizar información previa y hacer una conexión lógica.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es uno de los lugares donde pintó la obra 'La noche estrellada'?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere recordar el lugar donde Van Gogh pasó su infancia, lo que implica tener conocimientos previos sobre la vida del artista.",
+      "final_difficulty": 0.3
+    }
+  ]
+}

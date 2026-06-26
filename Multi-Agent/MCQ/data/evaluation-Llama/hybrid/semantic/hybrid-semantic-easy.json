@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "easy",
+    "methodology": "semantic",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.423,
+    "level_match_pct": 100.0,
+    "total_questions": 13,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿En qué año nació Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.0,
+      "reason": "La pregunta sobre el año de nacimiento es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál es su obra más famosa relacionada con la noche?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre la obra más famosa relacionada con la noche es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre el movimiento artístico al que perteneció Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué ciudad murió Vincent Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre la ciudad en que murió Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿En qué país nació Vincent van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta sobre el país en que nació Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué fue su ocupación antes de dedicarse a la pintura?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre la ocupación de Van Gogh antes de dedicarse a la pintura es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el nombre del amigo de Van Gogh que se suicidó?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta sobre el amigo de Van Gogh que se suicidó es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué ciudad fue la última residencia de Van Gogh antes de su muerte?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta sobre la ciudad que fue la última residencia de Van Gogh antes de su muerte es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Dónde se encuentra el museo más grande del mundo con obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta sobre el museo más grande del mundo con obras de Van Gogh es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué enfermedad padeció Van Gogh durante gran parte de su vida?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta sobre la enfermedad que padeció Van Gogh durante gran parte de su vida es una información básica y fácilmente accesible.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué paisaje pintó Van Gogh en muchas de sus obras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta es fácil porque requiere recordar un hecho general sobre Van Gogh, que cualquier visitante con conocimientos básicos podría saber.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Dónde se encuentra la tumba de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta es fácil porque requiere recordar un hecho general sobre la ubicación de la tumba de Van Gogh, que cualquier visitante con conocimientos básicos podría saber.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál de las siguientes fechas es incorrecta para una exhibición importante de su obra?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil porque requiere recordar una fecha general de exhibición, que cualquier visitante con conocimientos básicos podría saber.",
+      "final_difficulty": 0.2
+    }
+  ]
+}

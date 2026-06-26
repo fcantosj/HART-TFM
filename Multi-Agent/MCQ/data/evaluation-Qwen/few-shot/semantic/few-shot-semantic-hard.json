@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "semantic",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.707,
+    "level_match_pct": 85.7,
+    "total_questions": 14,
+    "level_matches": 12
+  },
+  "questions": [
+    {
+      "question": "¿En qué ciudad se estableció Van Gogh en 1888?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere análisis de la información sobre Van Gogh y su estilo artístico, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Qué enfermedad sufrió Van Gogh durante su vida?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere evaluar la información sobre las teorías de Hulsker y Sweetman, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el nombre de su hermano mayor?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere aplicar el conocimiento sobre la vida y obra de Van Gogh, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué es la teoría de que más del 50% de las obras atribuidas a Van Gogh son falsificaciones?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere evaluar la información sobre las teorías de Hulsker y Sweetman, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuántas cartas escribió a su hermano Theo entre 1880 y 1890?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere recordar el número de cartas que escribió a su hermano Theo, lo que la hace accesible para un visitante con conocimientos generales.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el estilo artístico que Van Gogh dominó en sus obras?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere comprender el estilo artístico de Van Gogh, lo que la hace accesible para un visitante con conocimientos generales.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué obra de Van Gogh es considerada una de sus últimas obras antes de su muerte?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere análisis de la información sobre Van Gogh y su estilo artístico, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Van Gogh finalmente encontró la paz en su vida?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere evaluar la información sobre las teorías de Hulsker y Sweetman, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿En qué año murió Vincent van Gogh?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "Esta pregunta requiere evaluar la información sobre las teorías de Hulsker y Sweetman, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Dónde se encuentra la casa amarilla de Van Gogh en el presente?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere aplicar el conocimiento sobre la vida y obra de Van Gogh, lo que la hace más difícil para un visitante genérico.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál fue el número de obras que atribuyó a Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento específico sobre la obra de Van Gogh y su producción artística, lo que la hace difícil para alguien sin experiencia previa en el tema.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué médico trató a Van Gogh en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento específico sobre la obra de Van Gogh y su producción artística, lo que la hace difícil para alguien sin experiencia previa en el tema.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el nombre del amigo que se encargó de enterrar a Van Gogh después de su muerte?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere un conocimiento específico sobre la obra de Van Gogh y su producción artística, lo que la hace difícil para alguien sin experiencia previa en el tema.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿A qué época artística pertenece la obra 'La noche estrellada'?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere un conocimiento específico sobre la obra de Van Gogh y su producción artística, lo que la hace difícil para alguien sin experiencia previa en el tema.",
+      "final_difficulty": 0.6
+    }
+  ]
+}

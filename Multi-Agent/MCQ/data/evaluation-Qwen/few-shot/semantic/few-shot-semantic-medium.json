@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "semantic",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.597,
+    "level_match_pct": 47.4,
+    "total_questions": 19,
+    "level_matches": 9
+  },
+  "questions": [
+    {
+      "question": "¿En qué año comenzó a sufrir de problemas de salud mental?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué color era el cabello de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprensión de la obra y estilo de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Dónde falleció Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere análisis del contexto y la obra de Van Gogh, lo que hace que sea más desafiante.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue un tema recurrente en la obra de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere conocimiento específico sobre la vida de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Quién escribió sobre la vida y obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere comprensión de la obra y estilo de Van Gogh, pero también requiere contexto adicional.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Dónde se encuentra la casa donde Van Gogh pintó 'La noche estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere análisis del contexto y la obra de Van Gogh, lo que hace que sea muy desafiante.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué enfermedad sufrió Van Gogh durante su estancia en Saint-Rémy?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil y requiere conocimiento básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Qué movimiento artístico fundó Van Gogh en Arlés?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere evaluación del contexto y la obra de Van Gogh, lo que hace que sea muy desafiante.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cómo se llamaba la ciudad donde Van Gogh pasó parte de su infancia?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.0,
+      "reason": "La pregunta es fácil y requiere conocimiento básico sobre la vida de Van Gogh.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Cuántos años vivió Van Gogh después de la muerte de su hermano Theo?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprensión de la obra y estilo de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué obra de Van Gogh se considera una de sus obras maestras?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimiento específico sobre la obra de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿En cuál de los siguientes lugares se refugió Van Gogh durante un tiempo?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprensión del contexto en el que Van Gogh se refugió, pero no es demasiado compleja.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Cuál fue el nombre de la casa que Van Gogh alquiló en Arlés?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere aplicación de conocimientos sobre la casa que Van Gogh alquiló en Arlés.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿En qué fecha murió Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere análisis del contexto y la fecha de muerte de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el nombre del pequeño museo en Amsterdam que albergaba las obras de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimiento específico sobre el pequeño museo en Amsterdam que albergaba las obras de Van Gogh.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Cuál era el nombre del psiquiatra que trataba a Van Gogh en Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprensión del contexto en el que Van Gogh fue tratado por un psiquiatra.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre del hospital donde Van Gogh fue internado en Saint-Rémy?",
+      "cognitive_level": "apply",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere aplicación de conocimientos sobre el hospital donde Van Gogh fue internado en Saint-Rémy.",
+      "final_difficulty": 0.85
+    },
+    {
+      "question": "¿En qué país nació Vincent Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere análisis del contexto y el país de nacimiento de Van Gogh.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿En qué país se encuentra el lugar donde Van Gogh murió?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere evaluación del contexto en el que Van Gogh murió y el país donde se encuentra el lugar de su muerte.",
+      "final_difficulty": 0.95
+    }
+  ]
+}

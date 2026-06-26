@@ -1,0 +1,212 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "semantic",
+    "prompt_type": "hybrid",
+    "mean_difficulty": 0.586,
+    "level_match_pct": 59.1,
+    "total_questions": 22,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el título de la obra que Van Gogh pintó en Arlés en 1888 y que representa una casa amarilla?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere analizar la información sobre Van Gogh y su obra, así como reconocer el título de una de sus pinturas más famosas.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Quién fue la persona que más influyó en la vida y obra de Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la información sobre Van Gogh y su obra, así como reconocer el nombre del médico que atendió a Van Gogh en Arles.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿En qué hospital se sometió a una operación para tratar su enfermedad mental?",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere evaluar la información sobre el número de obras de Van Gogh en el Museo de Orsay, lo que implica una comprensión más profunda y crítica.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿A qué período artístico pertenece la obra 'La Aldea'?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la información sobre Van Gogh y su obra, así como reconocer el título original de una de sus pinturas más famosas.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Quién publicó un libro sobre la vida y obra de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere comprender la información sobre Van Gogh y su obra, así como reconocer el nombre de un artista que influyó en él.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿En qué pueblo francés vivió y trabajó Van Gogh durante un período importante de su vida?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere comprender la información sobre Van Gogh y su obra, así como reconocer el nombre del hospital donde se sometió a una operación.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el diagnóstico médico que se le dio a Van Gogh durante su estancia en Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.7,
+      "reason": "La pregunta requiere comprender la información sobre Van Gogh y su obra, así como reconocer el período artístico a que pertenece una de sus pinturas más famosas.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Cuál fue el nombre del médico que atendió a Van Gogh en Arles?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.8,
+      "reason": "La pregunta requiere recordar la información sobre Van Gogh y su obra, así como reconocer el nombre de un libro publicado sobre él.",
+      "final_difficulty": 0.2
+    },
+    {
+      "question": "¿Cuántas obras de Van Gogh se encuentran en el Museo de Orsay?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere recordar la información sobre Van Gogh y su obra, así como reconocer el nombre de un pueblo francés donde vivió.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Cuál fue el título original de la obra 'La noche estrellada' cuando la pintó Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.9,
+      "reason": "La pregunta requiere recordar la información sobre Van Gogh y su obra, así como reconocer el diagnóstico médico que se le dio durante su estancia en Saint-Rémy.",
+      "final_difficulty": 0.1
+    },
+    {
+      "question": "¿Qué enfermedad mental padeció Van Gogh a lo largo de su vida?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su enfermedad mental y sus estancias en diferentes hospitales psiquiátricos. Un visitante genérico no podría responderla sin una investigación previa.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el estilo artístico que Van Gogh exploró más a fondo en sus obras antes de su muerte?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la obra y estilo artístico de Van Gogh, incluyendo su técnica de pinceladas expresionistas.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre de la obra que se cree que inspiró su cuadro 'La noche estrellada'?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere un conocimiento básico de la obra y estilo artístico de Van Gogh, incluyendo su inspiración en poesía.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál es el nombre del hospital psiquiátrico donde Van Gogh se sometió a un tratamiento?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su estancia en el hospital psiquiátrico.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿En qué ciudad se suicidó Vincent van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su suicidio.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué artista influyó en la obra de Van Gogh durante su estancia en Arlés?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento básico de la obra y estilo artístico de Van Gogh, incluyendo su influencia en otros artistas.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Cuál fue el título de la biografía escrita por Willem Vogels",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su biografía escrita por Willem Vogels.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el nombre del museo que albergó la primera exposición de Van Gogh en vida?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su primera exposición en vida.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál fue el título de la obra en la que Van Gogh pintó un grupo de girasoles?",
+      "cognitive_level": "understand",
+      "level_match": false,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "Esta pregunta requiere un conocimiento básico de la obra y estilo artístico de Van Gogh, incluyendo su serie \"La Iglesia de Auvers\".",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Qué ciudad estaba pintando cuando creó la serie \"La Iglesia de Auvers\"?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.1,
+      "reason": "Esta pregunta requiere un conocimiento profundo de la vida y obra de Van Gogh, incluyendo su serie \"La Iglesia de Auvers\".",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿En qué época de su vida escribió Van Gogh la carta en la que afirmaba ser 'un artista nacido'? ",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la vida y obra de Van Gogh para determinar en qué época escribió la carta, lo que implica comprender su desarrollo artístico y personal.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Cuál fue el nombre de la amiga y modelo que inspiró algunas de sus obras más famosas?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la vida y obra de Van Gogh para determinar quién fue su modelo e inspiración, lo que implica comprender sus relaciones personales y su proceso creativo.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "hybrid",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.59,
+    "level_match_pct": 50.0,
+    "total_questions": 10,
+    "level_matches": 5
+  },
+  "questions": [
+    {
+      "question": "¿Cuál fue el resultado de la concesión del estatus oficial al Parque Nacional Van Gogh en 2025?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimientos específicos sobre la vida y obra de Van Gogh, pero no es demasiado compleja.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué ciudad fue el lugar donde Van Gogh pintó 'La casa amarilla', una de sus obras más famosas?",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere aplicar conocimientos sobre el estilo artístico de Van Gogh y su influencia en sus obras.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué enfermedad padecía Van Gogh durante su estancia en Saint-Rémy?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la relación entre la obra de Van Gogh y su estado emocional durante su estancia en Saint-Rémy.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Quién fue el psiquiatra que trataba a Van Gogh en Saint-Rémy?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprender la relación entre Van Gogh y su psiquiatra en Saint-Rémy.",
+      "final_difficulty": 0.5
+    },
+    {
+      "question": "¿Cuál fue el lugar donde Vincent van Gogh recibió tratamiento por su enfermedad?",
+      "cognitive_level": "evaluate",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere evaluar la importancia de la obra 'El Jardín de los zorrinos' en la vida y obra de Van Gogh.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "¿Qué obra de arte es una representación simbólica de su estado emocional durante su estancia en Saint-Rémy?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta es fácil ya que requiere recordar el estilo artístico influyente en la obra temprana de Van Gogh.",
+      "final_difficulty": 0.3
+    },
+    {
+      "question": "¿Qué estilo artístico influyó en la obra temprana de Van Gogh?",
+      "cognitive_level": "create",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.6,
+      "reason": "La pregunta requiere crear una conexión entre la vida y obra de Van Gogh y su relación con las ciudades mencionadas.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "¿Cuál de las siguientes ciudades fue un lugar importante para la vida y el trabajo de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere comprender el tipo de arte que es conocido por sus obras 'La noche estrellada' y 'El café de la noche'.",
+      "final_difficulty": 0.4
+    },
+    {
+      "question": "¿Qué tipo de arte es conocido por sus obras 'La noche estrellada' y 'El café de la noche'? ",
+      "cognitive_level": "apply",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere aplicar conocimientos sobre la relación entre Van Gogh y su obra 'La Noche Estrellada'.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "¿Qué relación tiene Van Gogh con el famoso cuadro 'La Noche Estrellada'?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la relación entre Van Gogh y su obra 'La Noche Estrellada'.",
+      "final_difficulty": 0.7
+    }
+  ]
+}

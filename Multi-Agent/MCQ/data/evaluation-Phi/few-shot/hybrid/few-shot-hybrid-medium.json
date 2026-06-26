@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "medium",
+    "methodology": "hybrid",
+    "prompt_type": "few-shot",
+    "mean_difficulty": 0.57,
+    "level_match_pct": 86.7,
+    "total_questions": 15,
+    "level_matches": 13
+  },
+  "questions": [
+    {
+      "question": "¿Qué relación tiene el período de tiempo que Van Gogh pasó en Auvers-sur-Oise con la cantidad de obras que se le atribuyen?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprender la relación entre el período de tiempo que Van Gogh pasó en Auvers-sur-Oise y la cantidad de obras que se le atribuyen.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué movimiento artístico se asocia con la obra 'La noche estrellada'?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprender el movimiento artístico asociado con la obra 'La noche estrellada'.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Cuál de los siguientes libros es una biografía de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere recordar el título de una biografía de Van Gogh.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Qué ciudad es considerada la última residencia de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprender la ciudad que es considerada la última residencia de Van Gogh.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿En qué ciudad se refirió a sí mismo como \"el rey de la miseria\"?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprender en qué ciudad se refirió a sí mismo como \"el rey de la miseria\".",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Cuál es el título del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere recordar el título del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿En qué año falleció Van Gogh?",
+      "cognitive_level": "remember",
+      "level_match": false,
+      "evaluated_level": "easy",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere recordar el año en que falleció Van Gogh.",
+      "final_difficulty": 0.35
+    },
+    {
+      "question": "¿En qué ciudad nació Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprender la ciudad en la que nació Van Gogh.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué tipo de arte creó Van Gogh en su mayoría?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere comprender el tipo de arte que creó Van Gogh en su mayoría.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿Dónde está enterrado Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere comprender dónde está enterrado Van Gogh.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿En qué ciudad se encuentra el Metropolitan Museum of Art que expuso las obras de Van Gogh en Arles?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere conocimientos específicos sobre la ubicación del Metropolitan Museum of Art y su exposición de obras de Van Gogh, lo que la hace accesible pero desafiante para un visitante con atención a las obras.",
+      "final_difficulty": 0.55
+    },
+    {
+      "question": "¿Qué autor escribió una biografía sobre la vida de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere conocimientos específicos sobre la biografía de Van Gogh y su autor, lo que la hace accesible pero desafiante para un visitante con atención a las obras.",
+      "final_difficulty": 0.65
+    },
+    {
+      "question": "¿En qué lugar se encuentra la casa de Van Gogh en Arlés?",
+      "cognitive_level": "remember",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.1,
+      "reason": "La pregunta requiere conocimientos específicos sobre la ubicación de la casa de Van Gogh en Arlés, lo que la hace accesible pero desafiante para un visitante con atención a las obras.",
+      "final_difficulty": 0.45
+    },
+    {
+      "question": "¿Cuál fue el nombre del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+      "cognitive_level": "understand",
+      "level_match": true,
+      "evaluated_level": "medium",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere conocimientos específicos sobre el libro escrito por Steven Naifeh y Gregory White Smith, lo que la hace accesible pero desafiante para un visitante con atención a las obras.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál es el nombre del libro que investiga la autenticidad de las obras atribuidas a Van Gogh?",
+      "cognitive_level": "analyze",
+      "level_match": false,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere conocimientos específicos sobre la autenticidad de las obras atribuidas a Van Gogh y su investigación, lo que la hace desafiante incluso para un visitante con atención a las obras.",
+      "final_difficulty": 0.8
+    }
+  ]
+}

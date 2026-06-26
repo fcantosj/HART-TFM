@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "artist": "Vangogh",
+    "level": "hard",
+    "methodology": "hybrid",
+    "prompt_type": "role-based",
+    "mean_difficulty": 0.771,
+    "level_match_pct": 100.0,
+    "total_questions": 7,
+    "level_matches": 7
+  },
+  "questions": [
+    {
+      "question": "¿Qué tema se refleja en la obra 'Fishing Boats on the Beach at Saintes-Maries-de-la-Mer', de 1888?",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere analizar la obra de Van Gogh y comprender su tema, estilo y significado.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "Un crítico de arte diría que esta obra es un ejemplo de postimpresionismo porque... ",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere evaluar la obra de Van Gogh en el contexto del postimpresionismo y comprender su innovación.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "¿Cuál de estas interpretaciones es más coherente con la visión de Van Gogh sobre el arte?",
+      "cognitive_level": "create",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere crear una interpretación coherente con la visión de Van Gogh sobre el arte.",
+      "final_difficulty": 0.9
+    },
+    {
+      "question": "Un historiador del arte diría que la serie de obras de Van Gogh creadas durante su estancia en Arlés reflejan un período de gran creatividad y experimentación artística.",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.5,
+      "reason": "La pregunta requiere analizar la serie de obras de Van Gogh creadas durante su estancia en Arlés y comprender su significado.",
+      "final_difficulty": 0.6
+    },
+    {
+      "question": "Un crítico de arte diría que esta obra de Van Gogh es 'El Jardín de los Olivos' porque...",
+      "cognitive_level": "evaluate",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.4,
+      "reason": "La pregunta requiere evaluar la obra de Van Gogh en el contexto del expresionismo y comprender su significado.",
+      "final_difficulty": 0.8
+    },
+    {
+      "question": "Un crítico de arte diría que esta obra es 'una expresión intensa y emocional del dolor y la angustia' porque",
+      "cognitive_level": "analyze",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.3,
+      "reason": "La pregunta requiere analizar la obra de Van Gogh en el contexto del arte y comprender su significado.",
+      "final_difficulty": 0.7
+    },
+    {
+      "question": "Un crítico de arte diría que esta obra es una representación del lado oscuro de la personalidad de Van Gogh porque.",
+      "cognitive_level": "create",
+      "level_match": true,
+      "evaluated_level": "hard",
+      "semantic_similarity": 0.2,
+      "reason": "La pregunta requiere crear una interpretación coherente con la visión de Van Gogh sobre el arte.",
+      "final_difficulty": 0.9
+    }
+  ]
+}
